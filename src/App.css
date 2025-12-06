@@ -1,0 +1,113 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #222;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  padding: 16px 32px;
+  background: #111;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.active-link {
+  color: #ffcc00;
+  font-weight: bold;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+}
+
+input {
+  padding: 8px;
+  font-size: 16px;
+  width: 240px;
+}
+
+button {
+  padding: 8px 14px;
+  background: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333;
+}
+
+ul {
+  list-style: none;
+  padding: 20px;
+  margin: 0;
+}
+
+li {
+  margin-bottom: 8px;
+}
+
+li a {
+  text-decoration: none;
+  color: #333;
+}
+
+li a:hover {
+  text-decoration: underline;
+}
+
+.movie-container {
+  padding: 20px;
+}
+
+.movie-top {
+  display: flex;
+  gap: 20px;
+}
+
+.movie-top img {
+  width: 300px;
+  border-radius: 6px;
+}
+
+.movie-info {
+  max-width: 600px;
+}
+
+.cast-list,
+.reviews-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.cast-list li {
+  width: 200px;
+}
+
+.cast-list img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.text {
+  padding: 40px;
+  font-size: 24px;
+}
